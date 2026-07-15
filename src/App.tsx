@@ -19,9 +19,10 @@ export default function App() {
         granularity="d1"
         data={exampleData}
         theme="dark"
+        scaleSmoothing
       >
         <Panel heightRatio={3}>
-          <Candlesticks />
+          <Candlesticks/>
           <SMA period={20} />
           <BollingerBands />
         </Panel>
